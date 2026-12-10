@@ -22,6 +22,7 @@ main{padding-top:max(24px,env(safe-area-inset-top));padding-bottom:max(36px,env(
 .day-input{display:grid;grid-template-columns:46px minmax(0,1fr) auto 46px;align-items:center;gap:8px;margin-top:8px}
 .day-input input{color:var(--work);font-size:16px}
 .day-input .step{width:46px}
+.day-range{accent-color:var(--work);margin:6px 0 0;height:32px}.day-marks{margin-bottom:2px}
 .nonworking{background:#121b28;border-radius:12px;padding:12px;margin-top:10px;color:var(--muted)}
 #clearWeek{width:100%;margin-top:14px;background:transparent}
 #plannerStatus.over{color:var(--medical)}
@@ -50,7 +51,7 @@ main{padding-top:max(24px,env(safe-area-inset-top));padding-bottom:max(36px,env(
 <div class="planner-progress" id="plannerProgress" role="progressbar" aria-label="Weekly work progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span id="plannerProgressFill"></span></div>
 <div class="row"><span class="hint">Work hours entered</span><strong class="work" id="plannerLogged">0.00 h</strong></div>
 </section>
-<section class="card"><h2>Daily working hours</h2><p class="hint" style="margin-top:5px">Enter only the hours you work or plan to work, in 15-minute increments. The remaining figure beside each day is cumulative up to that day.</p><div id="plannerDays"></div></section>
+<section class="card"><h2>Daily working hours</h2><p class="hint" style="margin-top:5px">Enter your working hours by typing, dragging the slider or using the + and − buttons (15-minute increments). The remaining figure beside each day is cumulative up to that day.</p><div id="plannerDays"></div></section>
 <button id="clearWeek" type="button">Clear this week's daily hours</button>
 <p class="note">Daily entries are saved on this device separately for each week. Annual and medical leave are weekly allowances, not assigned to individual days. This planner is reusable, not a dated timesheet; clear its daily entries when starting a new week.</p>
 </section>
@@ -78,7 +79,7 @@ render();
  try{
   await navigator.serviceWorker.register('./sw.js');
   await navigator.serviceWorker.ready;
-  const cache=await caches.open('mrh-app-v1.7.0');
+  const cache=await caches.open('mrh-app-v1.7.1');
   const files=['./index.html','./manifest.webmanifest','./icon-180.png','./icon-192.png','./icon-512.png'];
   const available=await Promise.all(files.map(f=>cache.match(new URL(f,document.baseURI).href)));
   if(available.every(Boolean))show('Offline ready',true);else show('Offline setup incomplete — reopen while online');
@@ -119,6 +120,7 @@ function update(skip){
   if(active.id==='short'&&i===4)return;
   const v=logged[active.id][i];cumulative+=v;
   const inp=$('dayHours'+i);if(inp!==skip)inp.value=fmt(v);
+  $('dayRange'+i).value=v/4;
   $('dayMinus'+i).disabled=v===0;
   $('dayPlus'+i).disabled=v===96;
   const delta=t.work-cumulative;
@@ -134,9 +136,10 @@ function buildDays(){
   const row=document.createElement('div');
   if(active.id==='short'&&i===4){row.className='nonworking';row.innerHTML='<strong>Friday</strong><div class="hint">Non-working Friday · No hours to enter</div>';root.appendChild(row);return;}
   row.className='planner-day';
-  row.innerHTML='<div class="day-heading"><label for="dayHours'+i+'">'+day+'</label><span class="day-after" id="dayAfter'+i+'"></span></div><div class="day-input"><button class="step" type="button" id="dayMinus'+i+'" aria-label="Subtract 15 minutes on '+day+'">−</button><input type="number" id="dayHours'+i+'" min="0" max="24" step="0.25" inputmode="decimal" aria-label="'+day+' working hours"><span class="unit">hrs</span><button class="step" type="button" id="dayPlus'+i+'" aria-label="Add 15 minutes on '+day+'">+</button></div>';
+  row.innerHTML='<div class="day-heading"><label for="dayHours'+i+'">'+day+'</label><span class="day-after" id="dayAfter'+i+'"></span></div><div class="day-input"><button class="step" type="button" id="dayMinus'+i+'" aria-label="Subtract 15 minutes on '+day+'">−</button><input type="number" id="dayHours'+i+'" min="0" max="24" step="0.25" inputmode="decimal" aria-label="'+day+' working hours"><span class="unit">hrs</span><button class="step" type="button" id="dayPlus'+i+'" aria-label="Add 15 minutes on '+day+'">+</button></div><input class="range day-range" type="range" id="dayRange'+i+'" min="0" max="24" step="0.25" aria-label="'+day+' working hours slider"><div class="marks day-marks" aria-hidden="true"><span>0 hrs</span><span>12 hrs</span><span>24 hrs</span></div>';
   root.appendChild(row);
   const n=$('dayHours'+i);
+  $('dayRange'+i).addEventListener('input',e=>setDay(i,q(Number(e.target.value))));
   $('dayMinus'+i).addEventListener('click',()=>setDay(i,logged[active.id][i]-1));
   $('dayPlus'+i).addEventListener('click',()=>setDay(i,logged[active.id][i]+1));
   n.addEventListener('input',()=>{if(n.value===''||Number.isFinite(n.valueAsNumber))setDay(i,n.value===''?0:q(n.valueAsNumber),n);});
