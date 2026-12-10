@@ -2,11 +2,59 @@
 :root{color-scheme:dark;--bg:#101620;--card:#1a2331;--line:#344154;--text:#f4f7fc;--muted:#aebbd0;--work:#60a5fa;--annual:#4ade80;--medical:#fb923c;--input:#f7d479}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.4 system-ui,-apple-system,sans-serif}main{max-width:720px;margin:auto;padding:24px 16px 36px}h1{font-size:29px;letter-spacing:-.8px;margin:0 0 4px}h2{font-size:20px;margin:0}p{margin:0}.sub,.hint{color:var(--muted);font-size:13px}.eyebrow{text-transform:uppercase;font-size:11px;font-weight:750;letter-spacing:1.8px;color:var(--work);margin-bottom:8px}.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:18px;margin-top:15px}.row{display:flex;align-items:center;justify-content:space-between;gap:10px}.rate{font-size:35px;font-weight:750;color:var(--input);font-variant-numeric:tabular-nums}.chip{padding:5px 10px;border-radius:10px;background:#283548;font-size:13px;font-weight:650;color:var(--muted)}.range{width:100%;height:32px;accent-color:var(--input);margin:7px 0;cursor:pointer}.alRange{accent-color:var(--annual)}.marks{display:flex;justify-content:space-between;font-size:11px;color:var(--muted)}.controls{display:flex;align-items:center;gap:8px;margin-top:12px}button,input[type=number]{font:inherit;min-height:46px;border:1px solid #526178;border-radius:12px;color:var(--text);background:#263347}button{padding:10px 15px;font-weight:700;cursor:pointer}button:active{background:#43536b}button:disabled{opacity:.35}input[type=number]{width:100%;min-width:0;text-align:center;padding:8px 6px;color:var(--input);font-weight:750;font-variant-numeric:tabular-nums;appearance:textfield}input::-webkit-inner-spin-button,input::-webkit-outer-spin-button{appearance:none;margin:0}.step{width:48px;font-size:23px;flex:none;line-height:1}.unit{font-size:13px;color:var(--muted)}.bar{height:33px;border-radius:9px;overflow:hidden;display:flex;background:#344154;margin:17px 0 14px}.seg{height:100%;display:flex;align-items:center;justify-content:center;color:#101620;font-size:12px;font-weight:800;overflow:hidden;white-space:nowrap;min-width:0;transition:width .12s ease}.work{color:var(--work)}.annual{color:var(--annual)}.medical{color:var(--medical)}.seg.work{background:var(--work);color:#101620}.seg.annual{background:var(--annual);color:#101620}.seg.medical{background:var(--medical);color:#101620}.line{display:grid;grid-template-columns:1fr 55px 78px;align-items:center;gap:7px;margin:10px 0;font-size:14px}.dot{display:inline-block;width:10px;height:10px;border-radius:3px;background:currentColor;margin-right:8px}.pct{text-align:right;color:var(--muted);font-variant-numeric:tabular-nums;font-size:12px}.hours{text-align:right;font-weight:750;font-variant-numeric:tabular-nums}.total{border-top:1px solid var(--line);padding-top:12px;margin-top:13px;font-size:13px}.totals{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:13px}.tile{border-radius:12px;background:#121b28;padding:12px 8px;text-align:center}.tile b{display:block;font-size:clamp(20px,5.6vw,28px);font-variant-numeric:tabular-nums;letter-spacing:-.5px}.tile span{font-size:11px;color:var(--muted)}.reset{width:100%;margin-top:15px;background:transparent}.note{margin:15px 3px 0;color:var(--muted);font-size:12px}label{font-weight:650;font-size:14px}.sectionLabel{margin-top:16px}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)}@media(prefers-reduced-motion:reduce){.seg{transition:none}}@media(min-width:650px){.weeks{display:grid;grid-template-columns:1fr 1fr;gap:14px}.weeks .card{min-width:0}.line{grid-template-columns:1fr 46px 68px;font-size:13px}}
 main{padding-top:max(24px,env(safe-area-inset-top));padding-bottom:max(36px,env(safe-area-inset-bottom));padding-left:max(16px,env(safe-area-inset-left));padding-right:max(16px,env(safe-area-inset-right))}.offline-status{margin-top:9px;font-size:12px;color:var(--muted);display:flex;align-items:center;gap:6px}.offline-status.ready{color:var(--annual)}.offline-status::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:currentColor}@media(max-width:649px){input[type=number]{font-size:16px}}
 [hidden]{display:none!important}.install-card{text-align:center;border-color:#526178}.install-card img{width:70px;height:70px;border-radius:16px}.install-card p{margin:9px 0}.install-actions{display:grid;gap:9px;margin-top:15px}.install-actions button{width:100%}.primary-action{background:var(--work);color:#101620;border-color:var(--work)}.header-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}.header-actions button{font-size:13px;min-height:42px}.install-guide{text-align:left;background:#121b28;padding:15px;border-radius:14px;margin-top:14px}.install-guide ol{padding-left:22px}.install-guide li{margin:8px 0}.install-guide select,#shareLink{font:inherit;background:#263347;color:var(--text);padding:10px;width:100%;border:1px solid #526178;border-radius:10px}.install-guide button{width:100%}#sharePanel{margin-top:10px}
-</style></head><body><main><header><div class="eyebrow">Personal calculator</div><div style="display:flex;align-items:center;gap:12px"><span style="width:48px;height:48px;flex:none"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><path fill="#60a5fa" d="M50 50 L50 5 A45 45 0 0 1 88.971143 72.5 Z"/><path fill="#4ade80" d="M50 50 L88.971143 72.5 A45 45 0 0 1 11.028857 72.5 Z"/><path fill="#fb923c" d="M50 50 L11.028857 72.5 A45 45 0 0 1 50 5 Z"/></svg></span><h1>MRH</h1></div><p class="sub">33-hour / 41-hour fortnight · 15-minute increments</p><p class="offline-status" id="offlineStatus" role="status">Preparing offline access…</p><div class="header-actions"><button id="installHelp" type="button">Install / help</button><button id="shareMRH" type="button">Share MRH</button></div><div id="sharePanel" hidden><label for="shareLink">Share this link</label><input id="shareLink" readonly type="text"><p class="hint" id="shareStatus" role="status"></p></div></header><section class="card install-card" id="welcomeMRH" hidden aria-labelledby="welcomeTitle"><img src="./icon-180.png" alt=""><h2 id="welcomeTitle">Welcome to MRH</h2><p class="sub">Medically Reduced Hours Calculator</p><p>Install MRH on your home screen for easy access, even without internet once offline setup is complete.</p><div class="install-actions"><button class="primary-action" id="installMRH" type="button">Install MRH</button><button id="continueMRH" type="button">Continue without installing</button></div><div id="installGuide" class="install-guide" hidden><h3>How to install</h3><label for="guideDevice">Your device</label><select id="guideDevice"><option value="ios">iPhone / iPad</option><option value="android">Android</option><option value="windows">Windows / Chromebook</option><option value="mac">Mac</option><option value="other">Other device</option></select><ol id="guideSteps"></ol><p class="hint" id="guideNote"></p><button id="closeGuide" type="button">Got it</button></div><p class="hint">Free · No account required · Settings stay on your device</p></section>
+
+.week-open{display:flex;align-items:center;gap:8px;background:none;border:0;padding:0;min-height:44px;text-align:left;color:var(--text);font-size:20px;line-height:1.2}
+.week-open span{color:var(--work);font-size:21px}
+.week-plan-link{width:100%;margin-top:14px;color:var(--work);background:#121b28;border-color:#526178;display:flex;align-items:center;justify-content:space-between;gap:8px}
+.week-plan-link small{font-size:12px;font-weight:600;text-align:right}
+.planner-back{background:transparent;color:var(--work);margin-bottom:16px}
+.planner-metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:14px}
+.planner-metrics .tile b{font-size:clamp(18px,5vw,26px)}
+.planner-remaining{padding:16px 0 4px;text-align:center}
+.planner-remaining strong{display:block;color:var(--work);font-size:40px;font-variant-numeric:tabular-nums;line-height:1.2}
+.planner-progress{height:13px;background:#344154;border-radius:8px;overflow:hidden;margin:14px 0 7px}
+.planner-progress span{height:100%;display:block;background:var(--work);transition:width .15s ease}
+.planner-day{padding:13px 0;border-bottom:1px solid var(--line)}
+.planner-day:last-child{border-bottom:0}
+.day-heading{display:flex;justify-content:space-between;align-items:baseline;gap:6px;flex-wrap:wrap}
+.day-heading label{font-size:16px}
+.day-after{color:var(--muted);font-size:12px;font-variant-numeric:tabular-nums}
+.day-input{display:grid;grid-template-columns:46px minmax(0,1fr) auto 46px;align-items:center;gap:8px;margin-top:8px}
+.day-input input{color:var(--work);font-size:16px}
+.day-input .step{width:46px}
+.nonworking{background:#121b28;border-radius:12px;padding:12px;margin-top:10px;color:var(--muted)}
+#clearWeek{width:100%;margin-top:14px;background:transparent}
+#plannerStatus.over{color:var(--medical)}
+#plannerStatus.done{color:var(--annual)}
+.planner-progress span.done{background:var(--annual)}
+@media(prefers-reduced-motion:reduce){.planner-progress span{transition:none}}
+
+</style></head><body><main><div id="calculatorHome"><header><div class="eyebrow">Personal calculator</div><div style="display:flex;align-items:center;gap:12px"><span style="width:48px;height:48px;flex:none"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><path fill="#60a5fa" d="M50 50 L50 5 A45 45 0 0 1 88.971143 72.5 Z"/><path fill="#4ade80" d="M50 50 L88.971143 72.5 A45 45 0 0 1 11.028857 72.5 Z"/><path fill="#fb923c" d="M50 50 L11.028857 72.5 A45 45 0 0 1 50 5 Z"/></svg></span><h1>MRH</h1></div><p class="sub">33-hour / 41-hour fortnight · 15-minute increments</p><p class="offline-status" id="offlineStatus" role="status">Preparing offline access…</p><div class="header-actions"><button id="installHelp" type="button">Install / help</button><button id="shareMRH" type="button">Share MRH</button></div><div id="sharePanel" hidden><label for="shareLink">Share this link</label><input id="shareLink" readonly type="text"><p class="hint" id="shareStatus" role="status"></p></div></header><section class="card install-card" id="welcomeMRH" hidden aria-labelledby="welcomeTitle"><img src="./icon-180.png" alt=""><h2 id="welcomeTitle">Welcome to MRH</h2><p class="sub">Medically Reduced Hours Calculator</p><p>Install MRH on your home screen for easy access, even without internet once offline setup is complete.</p><div class="install-actions"><button class="primary-action" id="installMRH" type="button">Install MRH</button><button id="continueMRH" type="button">Continue without installing</button></div><div id="installGuide" class="install-guide" hidden><h3>How to install</h3><label for="guideDevice">Your device</label><select id="guideDevice"><option value="ios">iPhone / iPad</option><option value="android">Android</option><option value="windows">Windows / Chromebook</option><option value="mac">Mac</option><option value="other">Other device</option></select><ol id="guideSteps"></ol><p class="hint" id="guideNote"></p><button id="closeGuide" type="button">Got it</button></div><p class="hint">Free · No account required · Settings stay on your device</p></section>
 <section class="card"><div class="row"><div><h2>Assigned working rate</h2><p class="hint">Applied to both weeks</p></div><output class="rate" id="rateLabel">50%</output></div><label class="sr" for="rate">Assigned working percentage</label><input class="range" type="range" id="rate" min="0" max="100" step="1" value="50"><div class="marks"><span>0%</span><span>25%</span><span>50%</span><span>75%</span><span>100%</span></div><div class="controls"><button class="step" id="rateMinus" aria-label="Decrease working percentage">−</button><input type="number" id="rateNumber" min="0" max="100" step="1" inputmode="numeric" aria-label="Working percentage"><span class="unit">%</span><button class="step" id="ratePlus" aria-label="Increase working percentage">+</button></div><p class="hint" style="margin-top:10px">Permitted absence before annual leave: <strong id="absenceRate">50%</strong></p></section>
 <div class="weeks" id="weeks"></div>
 <section class="card"><div class="row"><h2>Fortnight total</h2><span class="chip">74 hours</span></div><div class="bar" id="fortBar" role="img" aria-label="Fortnight breakdown"><div class="seg work"></div><div class="seg annual"></div><div class="seg medical"></div></div><div class="totals"><div class="tile"><b class="work" id="sumWork">0.00</b><span>Work hours</span></div><div class="tile"><b class="annual" id="sumAnnual">0.00</b><span>Annual leave</span></div><div class="tile"><b class="medical" id="sumMedical">0.00</b><span>Medical leave</span></div></div><div class="row total"><span>Hours accounted for</span><strong id="sumTotal">74.00 hrs</strong></div></section>
-<button class="reset" id="reset">Reset to 50% · no annual leave</button><p class="note">Annual leave replaces medical leave first. Once medical leave reaches zero, additional annual leave reduces working hours. Assigned hours are rounded to the nearest quarter-hour for each week. Settings are saved on this device when local storage is available.</p></main>
+<button class="reset" id="reset">Reset to 50% · no annual leave</button><p class="note">Annual leave replaces medical leave first. Once medical leave reaches zero, additional annual leave reduces working hours. Assigned hours are rounded to the nearest quarter-hour for each week. Settings are saved on this device when local storage is available.</p></div>
+<section id="weekPlanner" hidden aria-labelledby="plannerTitle">
+<button class="planner-back" id="plannerBack" type="button">‹ Back to calculator</button>
+<div class="eyebrow">Weekly hours planner</div>
+<h1 id="plannerTitle" tabindex="-1">Short week</h1><p class="sub" id="plannerSubtitle"></p>
+<section class="card">
+<div class="row"><h2>Weekly allowance</h2><span class="chip" id="plannerRate"></span></div>
+<div class="planner-metrics">
+<div class="tile"><b class="work" id="plannerTarget">0.00</b><span>Work required (h)</span></div>
+<div class="tile"><b class="annual" id="plannerAnnual">0.00</b><span>Annual leave (h)</span></div>
+<div class="tile"><b class="medical" id="plannerMedical">0.00</b><span>Medical leave (h)</span></div>
+</div>
+<p class="hint" style="margin-top:10px">Leave is carried over automatically from the calculator.</p>
+<div class="planner-remaining"><p class="hint">Work hours remaining</p><strong id="plannerRemaining">0.00 h</strong><p id="plannerStatus" role="status"></p></div>
+<div class="planner-progress" id="plannerProgress" role="progressbar" aria-label="Weekly work progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span id="plannerProgressFill"></span></div>
+<div class="row"><span class="hint">Work hours entered</span><strong class="work" id="plannerLogged">0.00 h</strong></div>
+</section>
+<section class="card"><h2>Daily working hours</h2><p class="hint" style="margin-top:5px">Enter only the hours you work or plan to work, in 15-minute increments. The remaining figure beside each day is cumulative up to that day.</p><div id="plannerDays"></div></section>
+<button id="clearWeek" type="button">Clear this week's daily hours</button>
+<p class="note">Daily entries are saved on this device separately for each week. Annual and medical leave are weekly allowances, not assigned to individual days. This planner is reusable, not a dated timesheet; clear its daily entries when starting a new week.</p>
+</section>
+</main>
 <script>
 'use strict';
 const $=id=>document.getElementById(id), clamp=(n,min,max)=>Math.max(min,Math.min(max,n)), q=n=>Math.round(n*4), fmt=n=>(n/4).toFixed(2), percent=(n,t)=>(100*n/t).toFixed(1)+'%';
@@ -30,10 +78,93 @@ render();
  try{
   await navigator.serviceWorker.register('./sw.js');
   await navigator.serviceWorker.ready;
-  const cache=await caches.open('mrh-app-v1.6.0');
+  const cache=await caches.open('mrh-app-v1.7.0');
   const files=['./index.html','./manifest.webmanifest','./icon-180.png','./icon-192.png','./icon-512.png'];
   const available=await Promise.all(files.map(f=>cache.match(new URL(f,document.baseURI).href)));
   if(available.every(Boolean))show('Offline ready',true);else show('Offline setup incomplete — reopen while online');
  }catch(e){show('Offline setup incomplete — reopen while online');}
 })();
-</script><script>(function(){const el=id=>document.getElementById(id),w=el('welcomeMRH'),g=el('installGuide'),h=el('installHelp'),s=el('guideDevice'),dm=matchMedia('(display-mode: standalone)'),installed=()=>dm.matches||navigator.standalone===true;let promptEvent=null;const key='mrh-welcome-dismissed-v1';function dismissed(){try{return localStorage.getItem(key)==='yes'}catch(e){return false}}function dismiss(){try{localStorage.setItem(key,'yes')}catch(e){}w.hidden=true;g.hidden=true}function refresh(){h.hidden=installed();w.hidden=installed()||dismissed()}const ua=navigator.userAgent||'';s.value=/iPhone|iPad|iPod/i.test(ua)||(/Mac/i.test(ua)&&navigator.maxTouchPoints>1)?'ios':/Android/i.test(ua)?'android':/Mac/i.test(ua)?'mac':/Windows|CrOS|Linux/i.test(ua)?'windows':'other';const instructions={ios:['Open this page in Safari.','Tap Share (the square with an upward arrow).','Scroll down and tap Add to Home Screen.','If shown, keep Open as Web App enabled, then tap Add.','Open MRH from your home screen.'],android:['Open this page in Chrome.','Tap the three-dot menu.','Choose Install app or Add to Home screen.','Confirm and open MRH from your home screen.'],windows:['Open MRH in Chrome or Edge.','Find the install icon near the address bar or the Install / Apps option in the browser menu.','Confirm installation.'],mac:['Open MRH in Safari.','Choose File, then Add to Dock if available.','Confirm Add. You can also try Chrome or Edge.'],other:['Open the link in your browser.','Look for Install app or Add to Home Screen in the browser menu.','If unavailable, bookmark the calculator.']};function draw(){const list=el('guideSteps');list.textContent='';for(const step of instructions[s.value]){const li=document.createElement('li');li.textContent=step;list.appendChild(li)}el('guideNote').textContent='Open MRH while online until it says Offline ready.'}function guide(){w.hidden=false;g.hidden=false;draw();g.scrollIntoView({block:'nearest',behavior:'smooth'})}s.addEventListener('change',draw);window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();promptEvent=e});window.addEventListener('appinstalled',()=>{promptEvent=null;dismiss();h.hidden=true});if(dm.addEventListener)dm.addEventListener('change',refresh);el('installMRH').addEventListener('click',async()=>{if(installed()){refresh();return}if(promptEvent){const p=promptEvent;promptEvent=null;try{await p.prompt();const result=await p.userChoice;if(result.outcome==='accepted'){dismiss();return}}catch(e){}}guide()});h.addEventListener('click',guide);el('continueMRH').addEventListener('click',dismiss);el('closeGuide').addEventListener('click',dismiss);const url=new URL('./',location.href).href;el('shareLink').value=url;el('shareMRH').addEventListener('click',async()=>{if(navigator.share){try{await navigator.share({title:'MRH',text:'Medically Reduced Hours Calculator',url});return}catch(e){if(e.name==='AbortError')return}}el('sharePanel').hidden=false;try{await navigator.clipboard.writeText(url);el('shareStatus').textContent='Link copied. Paste it into a message.'}catch(e){el('shareLink').focus();el('shareLink').select();el('shareStatus').textContent='Copy the link above.'}});refresh()})();</script></body></html>
+</script><script>(function(){const el=id=>document.getElementById(id),w=el('welcomeMRH'),g=el('installGuide'),h=el('installHelp'),s=el('guideDevice'),dm=matchMedia('(display-mode: standalone)'),installed=()=>dm.matches||navigator.standalone===true;let promptEvent=null;const key='mrh-welcome-dismissed-v1';function dismissed(){try{return localStorage.getItem(key)==='yes'}catch(e){return false}}function dismiss(){try{localStorage.setItem(key,'yes')}catch(e){}w.hidden=true;g.hidden=true}function refresh(){h.hidden=installed();w.hidden=installed()||dismissed()}const ua=navigator.userAgent||'';s.value=/iPhone|iPad|iPod/i.test(ua)||(/Mac/i.test(ua)&&navigator.maxTouchPoints>1)?'ios':/Android/i.test(ua)?'android':/Mac/i.test(ua)?'mac':/Windows|CrOS|Linux/i.test(ua)?'windows':'other';const instructions={ios:['Open this page in Safari.','Tap Share (the square with an upward arrow).','Scroll down and tap Add to Home Screen.','If shown, keep Open as Web App enabled, then tap Add.','Open MRH from your home screen.'],android:['Open this page in Chrome.','Tap the three-dot menu.','Choose Install app or Add to Home screen.','Confirm and open MRH from your home screen.'],windows:['Open MRH in Chrome or Edge.','Find the install icon near the address bar or the Install / Apps option in the browser menu.','Confirm installation.'],mac:['Open MRH in Safari.','Choose File, then Add to Dock if available.','Confirm Add. You can also try Chrome or Edge.'],other:['Open the link in your browser.','Look for Install app or Add to Home Screen in the browser menu.','If unavailable, bookmark the calculator.']};function draw(){const list=el('guideSteps');list.textContent='';for(const step of instructions[s.value]){const li=document.createElement('li');li.textContent=step;list.appendChild(li)}el('guideNote').textContent='Open MRH while online until it says Offline ready.'}function guide(){w.hidden=false;g.hidden=false;draw();g.scrollIntoView({block:'nearest',behavior:'smooth'})}s.addEventListener('change',draw);window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();promptEvent=e});window.addEventListener('appinstalled',()=>{promptEvent=null;dismiss();h.hidden=true});if(dm.addEventListener)dm.addEventListener('change',refresh);el('installMRH').addEventListener('click',async()=>{if(installed()){refresh();return}if(promptEvent){const p=promptEvent;promptEvent=null;try{await p.prompt();const result=await p.userChoice;if(result.outcome==='accepted'){dismiss();return}}catch(e){}}guide()});h.addEventListener('click',guide);el('continueMRH').addEventListener('click',dismiss);el('closeGuide').addEventListener('click',dismiss);const url=new URL('./',location.href).href;el('shareLink').value=url;el('shareMRH').addEventListener('click',async()=>{if(navigator.share){try{await navigator.share({title:'MRH',text:'Medically Reduced Hours Calculator',url});return}catch(e){if(e.name==='AbortError')return}}el('sharePanel').hidden=false;try{await navigator.clipboard.writeText(url);el('shareStatus').textContent='Link copied. Paste it into a message.'}catch(e){el('shareLink').focus();el('shareLink').select();el('shareStatus').textContent='Copy the link above.'}});refresh()})();</script><script>
+
+(function(){
+'use strict';
+const home=$('calculatorHome'),panel=$('weekPlanner');
+const days=['Monday','Tuesday','Wednesday','Thursday','Friday'];
+const storageKey='mrh-daily-work-v1';
+const fresh=()=>({short:[0,0,0,0,0],long:[0,0,0,0,0]});
+let logged=fresh(),active=null;
+function normalise(raw){const out=fresh();for(const w of weeks){if(Array.isArray(raw&&raw[w.id]))out[w.id]=days.map((_,i)=>w.id==='short'&&i===4?0:clamp(Math.round(Number(raw[w.id][i])||0),0,96));}return out;}
+try{logged=normalise(JSON.parse(localStorage.getItem(storageKey)));}catch(e){}
+function save(){try{localStorage.setItem(storageKey,JSON.stringify(logged));}catch(e){}}
+function progress(target,entries){const total=entries.reduce((n,v)=>n+v,0);return {total,remaining:Math.max(0,target-total),over:Math.max(0,total-target),percentage:target===0?100:Math.min(100,100*total/target)};}
+function targetFor(w){return calculate(w.total,state.rate,state[w.id]);}
+function refreshButtons(){for(const w of weeks){const t=targetFor(w),p=progress(t.work,logged[w.id]);const label=$(w.id+'PlanRemaining');if(label)label.textContent=p.over?fmt(p.over)+' h over target':p.remaining?fmt(p.remaining)+' h left':'Target met';}}
+function update(skip){
+ if(!active){refreshButtons();return;}
+ const t=targetFor(active),p=progress(t.work,logged[active.id]);
+ $('plannerRate').textContent=state.rate+'% work rate';
+ $('plannerTarget').textContent=fmt(t.work);
+ $('plannerAnnual').textContent=fmt(t.annual);
+ $('plannerMedical').textContent=fmt(t.medical);
+ $('plannerRemaining').textContent=fmt(p.remaining)+' h';
+ $('plannerLogged').textContent=fmt(p.total)+' h';
+ const status=$('plannerStatus');
+ status.textContent=p.over?fmt(p.over)+' h above your work target':p.remaining?'of '+fmt(t.work)+' h required':'Weekly work target met';
+ status.className=p.over?'over':p.remaining?'':'done';
+ $('plannerProgressFill').style.width=p.percentage+'%';
+ $('plannerProgressFill').classList.toggle('done',!p.remaining&&!p.over);
+ $('plannerProgress').setAttribute('aria-valuenow',String(Math.round(p.percentage)));
+ let cumulative=0;
+ days.forEach((day,i)=>{
+  if(active.id==='short'&&i===4)return;
+  const v=logged[active.id][i];cumulative+=v;
+  const inp=$('dayHours'+i);if(inp!==skip)inp.value=fmt(v);
+  $('dayMinus'+i).disabled=v===0;
+  $('dayPlus'+i).disabled=v===96;
+  const delta=t.work-cumulative;
+  $('dayAfter'+i).textContent=delta<0?fmt(-delta)+' h over target after '+day:fmt(delta)+' h left after '+day;
+ });
+ $('clearWeek').disabled=p.total===0;
+ refreshButtons();
+}
+function setDay(i,v,skip){if(!active||active.id==='short'&&i===4)return;logged[active.id][i]=clamp(Math.round(v),0,96);save();update(skip);}
+function buildDays(){
+ const root=$('plannerDays');root.textContent='';
+ days.forEach((day,i)=>{
+  const row=document.createElement('div');
+  if(active.id==='short'&&i===4){row.className='nonworking';row.innerHTML='<strong>Friday</strong><div class="hint">Non-working Friday · No hours to enter</div>';root.appendChild(row);return;}
+  row.className='planner-day';
+  row.innerHTML='<div class="day-heading"><label for="dayHours'+i+'">'+day+'</label><span class="day-after" id="dayAfter'+i+'"></span></div><div class="day-input"><button class="step" type="button" id="dayMinus'+i+'" aria-label="Subtract 15 minutes on '+day+'">−</button><input type="number" id="dayHours'+i+'" min="0" max="24" step="0.25" inputmode="decimal" aria-label="'+day+' working hours"><span class="unit">hrs</span><button class="step" type="button" id="dayPlus'+i+'" aria-label="Add 15 minutes on '+day+'">+</button></div>';
+  root.appendChild(row);
+  const n=$('dayHours'+i);
+  $('dayMinus'+i).addEventListener('click',()=>setDay(i,logged[active.id][i]-1));
+  $('dayPlus'+i).addEventListener('click',()=>setDay(i,logged[active.id][i]+1));
+  n.addEventListener('input',()=>{if(n.value===''||Number.isFinite(n.valueAsNumber))setDay(i,n.value===''?0:q(n.valueAsNumber),n);});
+  n.addEventListener('change',()=>{setDay(i,n.value===''?0:Number.isFinite(n.valueAsNumber)?q(n.valueAsNumber):logged[active.id][i]);});
+  n.addEventListener('blur',()=>{if(active)n.value=fmt(logged[active.id][i]);});
+ });
+}
+function route(){
+ const id=location.hash==='#short-week'?'short':location.hash==='#long-week'?'long':null;
+ const next=weeks.find(w=>w.id===id);
+ if(!next){const was=active;active=null;home.hidden=false;panel.hidden=true;refreshButtons();if(was){const opener=$(was.id+'Plan');if(opener)opener.focus({preventScroll:true});}return;}
+ active=next;home.hidden=true;panel.hidden=false;
+ $('plannerTitle').textContent=next.name;
+ $('plannerSubtitle').textContent=next.total/4+' contracted hours · '+(id==='short'?'Monday–Thursday':'Monday–Friday');
+ buildDays();update();window.scrollTo(0,0);$('plannerTitle').focus({preventScroll:true});
+}
+function open(w){location.hash=w.id+'-week';}
+for(const w of weeks){
+ const card=$(w.id+'Total').closest('section');
+ const heading=card.querySelector('h2');
+ const opener=document.createElement('button');opener.type='button';opener.className='week-open';opener.innerHTML=w.name+' <span aria-hidden="true">›</span>';opener.setAttribute('aria-label','Open '+w.name.toLowerCase()+' hours planner');heading.textContent='';heading.appendChild(opener);opener.addEventListener('click',()=>open(w));
+ const btn=document.createElement('button');btn.type='button';btn.id=w.id+'Plan';btn.className='week-plan-link';btn.innerHTML='<span>Daily hours planner ›</span><small id="'+w.id+'PlanRemaining"></small>';btn.addEventListener('click',()=>open(w));card.appendChild(btn);
+ card.addEventListener('click',e=>{if(e.target.closest('button,input,label,a,select,textarea'))return;open(w);});
+}
+$('plannerBack').addEventListener('click',()=>{location.hash='';});
+$('clearWeek').addEventListener('click',()=>{if(active&&confirm('Clear the daily hours for this '+active.name.toLowerCase()+'? Your annual leave and working percentage will not change.')){logged[active.id]=[0,0,0,0,0];save();update();}});
+for(const id of ['rate','rateNumber','rateMinus','ratePlus','reset',...weeks.flatMap(w=>[w.id+'Range',w.id+'Number',w.id+'Minus',w.id+'Plus'])]){const n=$(id);for(const event of ['input','change','click'])n.addEventListener(event,refreshButtons);}
+window.addEventListener('hashchange',route);route();
+})();
+
+</script></body></html>
