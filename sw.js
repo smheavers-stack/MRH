@@ -1,4 +1,4 @@
-const CACHE = 'mrh-app-v1.7.0';
+const CACHE = 'mrh-app-v1.7.1';
 const PREFIX = 'mrh-app-';
 const ASSETS = ['./index.html','./manifest.webmanifest','./icon-180.png','./icon-192.png','./icon-512.png'].map(path => new URL(path,self.registration.scope).href);
 self.addEventListener('install',event=>{
